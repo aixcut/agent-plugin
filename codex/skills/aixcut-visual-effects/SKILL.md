@@ -44,6 +44,8 @@ Use `aixcut_generator` for source-free generated clips. Catalog availability is 
 
 Use `aixcut_keyframe` for relational animation tracks. The owner may be a clip or an `fx:`, `mask:` or `trn:` ref from read; the owner, property type, base value and keyframe value must agree, and the written `owner_kind` follows the ref you pass. Use `aixcut_motion` for authored phase programs.
 
+For keys on a clip, attached effect or mask, `local_time_ms` is measured from the current visible start of the owning clip. For transitions it is measured from the transition start. After cropping, retiming, or splitting, read the current owner and keyframe times before referencing a point or placing a new one. Read the new refs on both sides of a split.
+
 ## Ref prefixes
 
 Read views and create results return the canonical prefix; write calls also accept the historical aliases in the third column.
