@@ -81,19 +81,18 @@ The conditional order remains visual structure → requested voice only → capt
 
 - Match script length to the available duration. As a rough estimate, Chinese narration uses 4–5 Chinese characters per second; calculate the target length before drafting.
 - Give the script a beginning, development, and conclusion; do not simply read asset titles aloud.
-- Choose a voice that matches the requested style. If none is specified, select a reasonable default and tell the user.
-- Follow `aixcut-voice` for the full workflow.
+- For new sound, follow `aixcut-generation` to describe the voice and acting or select a speaker reference that matches the brief.
 - Follow the language policy in `aixcut-basics`: the script uses the requested content language, independent of the conversation language.
 
 ## Stage 3: Render and place voice audio
 
 Run this stage only when the resolved voice intent is `generate-voice` or `replace-original`. For `preserve-original`, keep the source audio and skip rendering. For `needs-clarification`, ask one concise question before rendering.
 
-1. **Quote and submit:** Follow `aixcut-voice`: read catalog/draft, edit paragraphs, quote selected paragraphs, accept total credits, and submit the exact frozen recovery. Retain every operation identity and returned `jobId`. Poll each known Job with `aixcut_generate(action="get")` until terminal; do not regenerate successful children.
+1. **Quote and submit:** Follow `aixcut-generation` for the Seed Audio mode, prompt, and quote. Use `aixcut-voice` for the Project voice draft or user-approved traditional TTS. Poll each original Job with `aixcut_generate(action="get")` until terminal.
 2. **Place audio:** Use published media refs with `aixcut_audio(action="add")` only when placement was requested. Submission itself does not place audio or clear a track. Preserve custom timing and existing clips, confirm target range/track, then reread `timeline` and `audio` for matching source refs.
 3. **Transcript:** Reread the placed audio source's `transcript_status`. Only `transcript_status=available` permits automatic captions; report other states and follow the source's recovery guidance without fabricating captions or reimporting media.
 
-An unknown submission resumes the identical frozen recovery; do not create a new operation identity or change scripts while confirming it. Generation, placement, transcript readiness and audio quality have separate evidence.
+Recover an unknown submission with the original request and operation identity. Use frozen recovery for a traditional voice draft. Verify the published Media, timeline placement, transcript readiness, and listening.
 
 ## Stage 4: Captions
 
