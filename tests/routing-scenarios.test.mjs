@@ -26,6 +26,8 @@ test("scenario contracts preserve the important ordering guarantees", () => {
   assert.ok(sequence("talking-head-cleanup").indexOf("read_source_lines") < sequence("talking-head-cleanup").indexOf("speech_edit"));
   assert.ok(sequence("voice-with-quote").indexOf("speech_quote") < sequence("voice-with-quote").indexOf("speech_submit"));
   assert.ok(sequence("voice-with-quote").indexOf("user_accepted") < sequence("voice-with-quote").indexOf("speech_submit"));
+  assert.ok(sequence("seed-audio-with-quote").indexOf("quote") < sequence("seed-audio-with-quote").indexOf("user_accepted"));
+  assert.ok(sequence("seed-audio-with-quote").indexOf("user_accepted") < sequence("seed-audio-with-quote").indexOf("submit"));
   assert.ok(sequence("export-requested").indexOf("review") < sequence("export-requested").indexOf("export_submit"));
   assert.ok(sequence("assembly-promo").indexOf("visual_structure") < sequence("assembly-promo").indexOf("captions"));
   assert.ok(sequence("layout-vertical").indexOf("layout_set") < sequence("layout-vertical").indexOf("capture_timeline_frames"));
