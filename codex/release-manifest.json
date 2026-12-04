@@ -12,9 +12,9 @@
   "core": {
     "name": "@aixcut/plugin-core",
     "version": "1.3.0",
-    "manifest_sha256": "38362e717eb5cd835a289b9fcc46dd33a1293d2bf13d1917dad03afb073450f8"
+    "manifest_sha256": "56270f925d294c70b13fc8a7fd698b3e844a3ffb8cd9fbaf2caf543d6bfe2ca7"
   },
-  "catalog_sha256": "feda56c058eaf0e11468693da178024fc7a051a10028436c714bd0a4cd1cafcf",
+  "catalog_sha256": "3400d2e7648b931c34b01868a6fbb31c59da8a3e0bf522b13e2191e5ef154857",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -34,7 +34,7 @@
     },
     {
       "path": "contracts/core/action-contract.json",
-      "sha256": "7b6820c93888b00df41aa26400131af9350f70a29e2126a594d79e43b32c2a60"
+      "sha256": "8759ef48c10aa77fba848b6d7927930a635b6268aa21357313ff7b3db2a7c59c"
     },
     {
       "path": "contracts/core/checkpoint.schema.json",
@@ -42,7 +42,7 @@
     },
     {
       "path": "contracts/core/core-manifest.json",
-      "sha256": "aab8d5f891aeba4973b44efde6cf415e53d02f7b7dde9dce0fed69c031e74d62"
+      "sha256": "3c418684c0bc8fab47a2e322b91d7494d196177bffa61419e11ef8345e13f910"
     },
     {
       "path": "contracts/core/edit-plan.schema.json",
@@ -54,7 +54,7 @@
     },
     {
       "path": "contracts/core/mcp-tool-catalog.json",
-      "sha256": "feda56c058eaf0e11468693da178024fc7a051a10028436c714bd0a4cd1cafcf"
+      "sha256": "3400d2e7648b931c34b01868a6fbb31c59da8a3e0bf522b13e2191e5ef154857"
     },
     {
       "path": "contracts/core/operation-receipt.schema.json",
@@ -74,15 +74,15 @@
     },
     {
       "path": "contracts/core-lock.json",
-      "sha256": "27a52a3dfa9694c26cdc39f5f75047fd21f3b82d0ad63691feed6123bbb13595"
+      "sha256": "710ab5dff42012f00c549da0372d2c46b59f3effc24f6be7c36e07a992e40f22"
     },
     {
       "path": "contracts/core-manifest.json",
-      "sha256": "38362e717eb5cd835a289b9fcc46dd33a1293d2bf13d1917dad03afb073450f8"
+      "sha256": "56270f925d294c70b13fc8a7fd698b3e844a3ffb8cd9fbaf2caf543d6bfe2ca7"
     },
     {
       "path": "contracts/mcp-tool-catalog.json",
-      "sha256": "feda56c058eaf0e11468693da178024fc7a051a10028436c714bd0a4cd1cafcf"
+      "sha256": "3400d2e7648b931c34b01868a6fbb31c59da8a3e0bf522b13e2191e5ef154857"
     },
     {
       "path": "contracts/skill-tool-map.json",
@@ -170,7 +170,7 @@
     },
     {
       "path": "skills/aixcut-basics/references/intent-routing.md",
-      "sha256": "65755a8db53249eabca6853336bb19b56d061e948410e803617738e40b7acc0b"
+      "sha256": "58fc7ce37d69e6bbfa9b2e0fa85f9977e592a0f2ed1bbe5954a5a20fbfcb6184"
     },
     {
       "path": "skills/aixcut-basics/references/language.md",
@@ -194,11 +194,11 @@
     },
     {
       "path": "skills/aixcut-captions/references/actions.md",
-      "sha256": "4d68c1d9481e655696d641702d676663cad181456e45fd06a3823c598999b3ba"
+      "sha256": "7ddfbbcb3fea08bbddc162a4e3009e23d6e1c1ad5b213c15c982fc5819c56643"
     },
     {
       "path": "skills/aixcut-captions/SKILL.md",
-      "sha256": "880cd77eea33957fd2eb3dcc6e43ca96e1a7e18289e7ef170f5bae5df60e3a26"
+      "sha256": "973c66072815f59c5f60dc060fa1b969d7f4ec2ef463cf1f8d921a79d37b2a2c"
     },
     {
       "path": "skills/aixcut-documents/SKILL.md",
@@ -214,15 +214,15 @@
     },
     {
       "path": "skills/aixcut-generation/references/providers.md",
-      "sha256": "7233ddf03f760dbbdb9258cc00d8935ce46a9617a9d989330fd83f3edf1eeaa5"
+      "sha256": "c1d43865457c502160de0fef41b2a1efa4b5d8d32f049b937077cea5bbab2f7a"
     },
     {
       "path": "skills/aixcut-generation/SKILL.md",
-      "sha256": "e61732553dca976fe03e9e6b5a63ef5767b722dfcf1a6c96e217a549f4099b60"
+      "sha256": "e36aa871a68ceb4c9496d7a06be6b2da1d56c6bbce6751e40cf785d5ef567e98"
     },
     {
       "path": "skills/aixcut-known-errors/SKILL.md",
-      "sha256": "3c0ca01989eddcb4b9f0a430bb31b9527f7a4946316464b1128ac48ece8fd1bf"
+      "sha256": "4b02c7a55a5ee6d15172819cf059b60521c0ecee1ce33d6da8074241f4326dc6"
     },
     {
       "path": "skills/aixcut-login/agents/openai.yaml",
@@ -250,7 +250,7 @@
     },
     {
       "path": "skills/aixcut-timeline-editing/references/actions.md",
-      "sha256": "da5754974a235effb9dc1068a101a170f7a7329c85a23e78a702ae5677f3bd04"
+      "sha256": "7f23d946729132c0c4a2213fe132fb13a8e1cfd8b4309a1b056bb10285d14d6e"
     },
     {
       "path": "skills/aixcut-timeline-editing/references/frontend-actions.md",
@@ -258,7 +258,7 @@
     },
     {
       "path": "skills/aixcut-timeline-editing/SKILL.md",
-      "sha256": "e7dd0cf76373252ef16a364c65ba4a99a4b4390a224d245ef0705f91bc0bdd97"
+      "sha256": "789cae16c42e98f986963202abed0d3d81857db810f784032384696f6a1927e5"
     },
     {
       "path": "skills/aixcut-verification/references/actions.md",
@@ -270,19 +270,19 @@
     },
     {
       "path": "skills/aixcut-video-assembly/references/pipeline.md",
-      "sha256": "dd53c1bad58d8c29a7431a518df7cae38ee95e7f550587ebae9c29b4062d89ee"
+      "sha256": "3bcd88b8b656c45a19d4f162e7e2b0e4a0bd0b548de9175b16ae7fb8ca65ded7"
     },
     {
       "path": "skills/aixcut-video-assembly/SKILL.md",
-      "sha256": "f5b9515b780c65bd28f3ec2a09a392b11453fd27b3ee42253fa73d92f165acba"
+      "sha256": "74265f73ba773d1be2dda9443c5b0928b94fc30bc05d153fc39be1bb14339aa5"
     },
     {
       "path": "skills/aixcut-visual-effects/references/actions.md",
-      "sha256": "5be6db205a106c7910edafece02dc5d0eb9a3679e551546351cc9e87f81f7ea3"
+      "sha256": "9179c75e4ba6e726a4bdcfa26ba73f8a543d3efc26318956feff73ec234ee82c"
     },
     {
       "path": "skills/aixcut-visual-effects/SKILL.md",
-      "sha256": "4acc269eb10a9a1f83ba7e6bd9102ab244ab23ca2aff11f64890c1c3370e7163"
+      "sha256": "ad9923a74ae6e2a90cd2a219adeb6b17ab77f9b39ae9d910720a79b8fd2ad268"
     },
     {
       "path": "skills/aixcut-voice/references/actions.md",
@@ -290,11 +290,11 @@
     },
     {
       "path": "skills/aixcut-voice/references/video-sync.md",
-      "sha256": "ed198ecaae694f0d5b7ccace17abe55214a2b71f88a904ac1243ac082aa7e180"
+      "sha256": "ba91b0b5237d240a4ff376535f4b2ae901fe71a021d3db8628b8da159cf58586"
     },
     {
       "path": "skills/aixcut-voice/SKILL.md",
-      "sha256": "f3c687a95e7221a639496611acd6447989a016a13bfebafec51fef3cd5b04d5c"
+      "sha256": "18c14095374ada4b201d976273feea632e7c1aa889478d88fd8d66eae238c8bb"
     }
   ]
 }

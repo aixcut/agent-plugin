@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "server_contract_version": "1.4.0",
   "catalog_path": "contracts/mcp-tool-catalog.json",
-  "catalog_sha256": "feda56c058eaf0e11468693da178024fc7a051a10028436c714bd0a4cd1cafcf",
+  "catalog_sha256": "3400d2e7648b931c34b01868a6fbb31c59da8a3e0bf522b13e2191e5ef154857",
   "schemas": {
     "edit_plan": {
       "path": "contracts/edit-plan.schema.json",
@@ -1675,6 +1675,25 @@
         "value": 1,
         "local_time_ms": 0,
         "action": "add"
+      }
+    },
+    {
+      "id": "keyframe.add_group",
+      "tool": "aixcut_keyframe",
+      "selector": {
+        "field": "action",
+        "value": "add_group"
+      },
+      "effect": "write",
+      "example": {
+        "owner": "clip:hero",
+        "local_time_ms": 500,
+        "items": [
+          {
+            "property_id": "visual.transform.scale"
+          }
+        ],
+        "action": "add_group"
       }
     },
     {

@@ -192,6 +192,7 @@
       "name": "aixcut_keyframe",
       "actions": [
         "add",
+        "add_group",
         "delete",
         "set",
         "update"
