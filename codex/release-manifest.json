@@ -12,9 +12,9 @@
   "core": {
     "name": "@aixcut/plugin-core",
     "version": "1.3.0",
-    "manifest_sha256": "38362e717eb5cd835a289b9fcc46dd33a1293d2bf13d1917dad03afb073450f8"
+    "manifest_sha256": "e4dc8ad5ed500e0f9480f00594d9246f812e4bbeab9730e0c828e587b5246808"
   },
-  "catalog_sha256": "feda56c058eaf0e11468693da178024fc7a051a10028436c714bd0a4cd1cafcf",
+  "catalog_sha256": "964b33ab36b9753463cc1a31a0ca9bfba242d3595900598896405a7cd7b885a0",
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
@@ -34,7 +34,7 @@
     },
     {
       "path": "contracts/core/action-contract.json",
-      "sha256": "7b6820c93888b00df41aa26400131af9350f70a29e2126a594d79e43b32c2a60"
+      "sha256": "445ad14df0555e46059bc982056896b8cd7c103349932fcbf64c7e1b0d29f26f"
     },
     {
       "path": "contracts/core/checkpoint.schema.json",
@@ -42,7 +42,7 @@
     },
     {
       "path": "contracts/core/core-manifest.json",
-      "sha256": "aab8d5f891aeba4973b44efde6cf415e53d02f7b7dde9dce0fed69c031e74d62"
+      "sha256": "be89dba2eaf2a21f9f4cdd6e63edc64d8f17b6153107032c832acf41d36c6ae3"
     },
     {
       "path": "contracts/core/edit-plan.schema.json",
@@ -54,7 +54,7 @@
     },
     {
       "path": "contracts/core/mcp-tool-catalog.json",
-      "sha256": "feda56c058eaf0e11468693da178024fc7a051a10028436c714bd0a4cd1cafcf"
+      "sha256": "964b33ab36b9753463cc1a31a0ca9bfba242d3595900598896405a7cd7b885a0"
     },
     {
       "path": "contracts/core/operation-receipt.schema.json",
@@ -74,19 +74,19 @@
     },
     {
       "path": "contracts/core-lock.json",
-      "sha256": "27a52a3dfa9694c26cdc39f5f75047fd21f3b82d0ad63691feed6123bbb13595"
+      "sha256": "c96ca40aec34db099a8ca902547392e341fbd0166bfbc77cd202c9165e9c927c"
     },
     {
       "path": "contracts/core-manifest.json",
-      "sha256": "38362e717eb5cd835a289b9fcc46dd33a1293d2bf13d1917dad03afb073450f8"
+      "sha256": "e4dc8ad5ed500e0f9480f00594d9246f812e4bbeab9730e0c828e587b5246808"
     },
     {
       "path": "contracts/mcp-tool-catalog.json",
-      "sha256": "feda56c058eaf0e11468693da178024fc7a051a10028436c714bd0a4cd1cafcf"
+      "sha256": "964b33ab36b9753463cc1a31a0ca9bfba242d3595900598896405a7cd7b885a0"
     },
     {
       "path": "contracts/skill-tool-map.json",
-      "sha256": "5e918da3e6d650f0e6e36b7cc3e226a26e7babd0725b43aaaf73ea691fd4fb3c"
+      "sha256": "c6fe3cfd39245a0de1ac68e78da3b0aa1e1be0604d3de1b7b38a32b41786dead"
     },
     {
       "path": "references/core/orchestration.md",
@@ -170,7 +170,7 @@
     },
     {
       "path": "skills/aixcut-basics/references/intent-routing.md",
-      "sha256": "65755a8db53249eabca6853336bb19b56d061e948410e803617738e40b7acc0b"
+      "sha256": "2c9a9f6ccb9b2aa8cb97b5f1bc73c0d273bbe86b711a381df1e6ad564daa1e7c"
     },
     {
       "path": "skills/aixcut-basics/references/language.md",
@@ -190,15 +190,19 @@
     },
     {
       "path": "skills/aixcut-basics/SKILL.md",
-      "sha256": "4aa15eff8342458e8b5230c622f6415d833e247b4336d1480e1f309b2226b438"
+      "sha256": "df0fb0738f04f89f078c958abc15660a46ac2474fc94e79a0a16b51e313b2495"
     },
     {
       "path": "skills/aixcut-captions/references/actions.md",
-      "sha256": "4d68c1d9481e655696d641702d676663cad181456e45fd06a3823c598999b3ba"
+      "sha256": "7ddfbbcb3fea08bbddc162a4e3009e23d6e1c1ad5b213c15c982fc5819c56643"
     },
     {
       "path": "skills/aixcut-captions/SKILL.md",
-      "sha256": "880cd77eea33957fd2eb3dcc6e43ca96e1a7e18289e7ef170f5bae5df60e3a26"
+      "sha256": "960051d6c490311400dba8e1ef2ba14890b6a3743a4c86bbed95226d03f5a40e"
+    },
+    {
+      "path": "skills/aixcut-creator/SKILL.md",
+      "sha256": "ae7ff8345ba288d924203afb0850e17d245451bda3e859b05ebfcf0599ecedf9"
     },
     {
       "path": "skills/aixcut-documents/SKILL.md",
@@ -214,15 +218,15 @@
     },
     {
       "path": "skills/aixcut-generation/references/providers.md",
-      "sha256": "7233ddf03f760dbbdb9258cc00d8935ce46a9617a9d989330fd83f3edf1eeaa5"
+      "sha256": "c1d43865457c502160de0fef41b2a1efa4b5d8d32f049b937077cea5bbab2f7a"
     },
     {
       "path": "skills/aixcut-generation/SKILL.md",
-      "sha256": "e61732553dca976fe03e9e6b5a63ef5767b722dfcf1a6c96e217a549f4099b60"
+      "sha256": "e36aa871a68ceb4c9496d7a06be6b2da1d56c6bbce6751e40cf785d5ef567e98"
     },
     {
       "path": "skills/aixcut-known-errors/SKILL.md",
-      "sha256": "3c0ca01989eddcb4b9f0a430bb31b9527f7a4946316464b1128ac48ece8fd1bf"
+      "sha256": "4b02c7a55a5ee6d15172819cf059b60521c0ecee1ce33d6da8074241f4326dc6"
     },
     {
       "path": "skills/aixcut-login/agents/openai.yaml",
@@ -246,11 +250,11 @@
     },
     {
       "path": "skills/aixcut-talking-head/SKILL.md",
-      "sha256": "414b7a9c31f74d539578b790565be87007399d9ae655a85ebeb16bdaa619f4dd"
+      "sha256": "3dfc75f98f6fa93b0850ba8ca65b39be375f3910c4e620972c9eb46547b5c266"
     },
     {
       "path": "skills/aixcut-timeline-editing/references/actions.md",
-      "sha256": "da5754974a235effb9dc1068a101a170f7a7329c85a23e78a702ae5677f3bd04"
+      "sha256": "7f23d946729132c0c4a2213fe132fb13a8e1cfd8b4309a1b056bb10285d14d6e"
     },
     {
       "path": "skills/aixcut-timeline-editing/references/frontend-actions.md",
@@ -258,7 +262,7 @@
     },
     {
       "path": "skills/aixcut-timeline-editing/SKILL.md",
-      "sha256": "e7dd0cf76373252ef16a364c65ba4a99a4b4390a224d245ef0705f91bc0bdd97"
+      "sha256": "789cae16c42e98f986963202abed0d3d81857db810f784032384696f6a1927e5"
     },
     {
       "path": "skills/aixcut-verification/references/actions.md",
@@ -266,23 +270,23 @@
     },
     {
       "path": "skills/aixcut-verification/SKILL.md",
-      "sha256": "9e36694ce79b8f6896e7542a3c5660820828d09e0dc1491beb606ce1cd63000e"
+      "sha256": "267f80517ddff151ceb4b54a8ed2d88615d9977c9e68f9fa0735c23485ce39e6"
     },
     {
       "path": "skills/aixcut-video-assembly/references/pipeline.md",
-      "sha256": "dd53c1bad58d8c29a7431a518df7cae38ee95e7f550587ebae9c29b4062d89ee"
+      "sha256": "bcfeb1fa24419c5a1f9e2ef3345a9acef099b5b2a1b8ffc1914634218d581878"
     },
     {
       "path": "skills/aixcut-video-assembly/SKILL.md",
-      "sha256": "f5b9515b780c65bd28f3ec2a09a392b11453fd27b3ee42253fa73d92f165acba"
+      "sha256": "b1bf180dbe386c3842cb2544331fc3a3e059e0066921575b9587a7385a172322"
     },
     {
       "path": "skills/aixcut-visual-effects/references/actions.md",
-      "sha256": "5be6db205a106c7910edafece02dc5d0eb9a3679e551546351cc9e87f81f7ea3"
+      "sha256": "9179c75e4ba6e726a4bdcfa26ba73f8a543d3efc26318956feff73ec234ee82c"
     },
     {
       "path": "skills/aixcut-visual-effects/SKILL.md",
-      "sha256": "4acc269eb10a9a1f83ba7e6bd9102ab244ab23ca2aff11f64890c1c3370e7163"
+      "sha256": "ad9923a74ae6e2a90cd2a219adeb6b17ab77f9b39ae9d910720a79b8fd2ad268"
     },
     {
       "path": "skills/aixcut-voice/references/actions.md",
@@ -290,11 +294,11 @@
     },
     {
       "path": "skills/aixcut-voice/references/video-sync.md",
-      "sha256": "ed198ecaae694f0d5b7ccace17abe55214a2b71f88a904ac1243ac082aa7e180"
+      "sha256": "ba91b0b5237d240a4ff376535f4b2ae901fe71a021d3db8628b8da159cf58586"
     },
     {
       "path": "skills/aixcut-voice/SKILL.md",
-      "sha256": "f3c687a95e7221a639496611acd6447989a016a13bfebafec51fef3cd5b04d5c"
+      "sha256": "18c14095374ada4b201d976273feea632e7c1aa889478d88fd8d66eae238c8bb"
     }
   ]
 }

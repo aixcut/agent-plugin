@@ -1,6 +1,18 @@
 {
   "skills": [
     {
+      "skill": "aixcut-creator",
+      "surfaces": ["codex-hosted"],
+      "requires": ["aixcut-basics"],
+      "tools": {
+        "required": ["aixcut_read"],
+        "optional": ["aixcut_creator", "aixcut_effect", "aixcut_generate"],
+        "forbidden": []
+      },
+      "helper": null,
+      "references": []
+    },
+    {
       "skill": "aixcut-basics",
       "surfaces": [
         "codex-hosted"
@@ -264,6 +276,7 @@
         "aixcut_transcript"
         ],
         "optional": [
+          "aixcut_frontend",
           "aixcut_clip",
           "aixcut_audio",
           "aixcut_review"
@@ -400,6 +413,7 @@
       },
       "actions": {
         "aixcut_frontend": [
+          "analyze_source",
           "export_timeline",
           "export_timeline_status"
         ],
