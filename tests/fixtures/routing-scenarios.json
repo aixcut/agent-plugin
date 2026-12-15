@@ -41,13 +41,23 @@
   },
   {
     "id": "voice-with-quote",
-    "prompt": "写一段旁白并生成 AI 配音，先告诉我费用",
+    "prompt": "用项目里现有的配音草稿做传统 TTS，先告诉我费用",
     "route": "focused_task",
     "mainSkill": "aixcut-voice",
     "requiredSkills": ["aixcut-basics", "aixcut-voice"],
     "forbiddenTools": [],
     "requiredTools": ["aixcut_generate"],
-    "sequence": ["speech_read", "speech_edit", "speech_quote", "user_accepted", "speech_submit"]
+    "sequence": ["speech_read", "speech_quote", "user_accepted", "speech_submit"]
+  },
+  {
+    "id": "seed-audio-with-quote",
+    "prompt": "写一段旁白并生成 AI 配音，先告诉我费用",
+    "route": "focused_task",
+    "mainSkill": "aixcut-generation",
+    "requiredSkills": ["aixcut-basics", "aixcut-generation"],
+    "forbiddenTools": [],
+    "requiredTools": ["aixcut_generate"],
+    "sequence": ["catalog", "write_audio_prompt", "quote", "user_accepted", "submit", "get"]
   },
   {
     "id": "export-requested",

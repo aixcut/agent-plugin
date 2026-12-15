@@ -276,6 +276,7 @@
         "aixcut_transcript"
         ],
         "optional": [
+          "aixcut_frontend",
           "aixcut_clip",
           "aixcut_audio",
           "aixcut_review"
@@ -412,6 +413,7 @@
       },
       "actions": {
         "aixcut_frontend": [
+          "analyze_source",
           "export_timeline",
           "export_timeline_status"
         ],
