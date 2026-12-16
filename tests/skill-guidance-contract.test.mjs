@@ -17,9 +17,40 @@ const readJson = (path) => JSON.parse(readFileSync(path, "utf8"));
 for (const host of hosts) {
   const hostRoot = join(root, host);
   const skillsRoot = join(hostRoot, "skills");
+  test(`${host} distinguishes project status, new writes and receipt lookups`, () => {
+    const guide = readFileSync(join(skillsRoot, "aixcut-basics/SKILL.md"), "utf8");
+    assert.match(guide, /page_status.*omit .*timeline_id/);
+    assert.match(guide, /UUID v4.*schedule_run_now/);
+    assert.match(guide, /mutation_receipt.*original key/);
+    const timeline = readFileSync(join(skillsRoot, "aixcut-timeline-editing/SKILL.md"), "utf8");
+    assert.match(timeline, /NLE_IDEMPOTENCY_CONFLICT.*mutation_receipt.*never switch keys/i);
+  });
   const catalog = readJson(join(hostRoot, "contracts/mcp-tool-catalog.json"));
   const tools = new Map(catalog.tools.map((tool) => [tool.name, new Set(tool.actions)]));
   const skillFiles = walk(skillsRoot).filter((path) => path.endsWith(".md"));
+  test(`${host}: 口播从带时间的转写开始，字幕按成片时间分批写入`, () => {
+    const speech = readFileSync(join(skillsRoot, "aixcut-talking-head/SKILL.md"), "utf8");
+    assert.match(speech, /view="source_lines", source=media_id, include=\["time"\]/);
+    assert.ok(speech.includes("source_start_ms"));
+    assert.ok(speech.includes("duration_ms"));
+    const captions = readFileSync(join(skillsRoot, "aixcut-captions/SKILL.md"), "utf8");
+    assert.ok(captions.includes("output timeline"));
+    assert.ok(captions.includes("start_ms"));
+    assert.ok(captions.includes("safe area"));
+  });
+  test(`${host}: 首调示例必须可执行，画布操作指定时间轴`, () => {
+    const basics = readFileSync(join(skillsRoot, "aixcut-basics/SKILL.md"), "utf8");
+    assert.ok(basics.includes('aixcut_agent_bootstrap(action="start", intent="talking_head")'));
+    const projects = readFileSync(join(skillsRoot, "aixcut-projects/SKILL.md"), "utf8");
+    assert.ok(projects.includes('aixcut_open(target="project_list")'));
+    for (const file of skillFiles) {
+      const text = readFileSync(file, "utf8");
+      assert.doesNotMatch(text, /intent=\.\.\.|aixcut_project\(action="list"\)/, file);
+      for (const line of text.split("\n").filter(l => l.includes('aixcut_project(action="canvas"'))) {
+        assert.match(line, /timeline_id/, file);
+      }
+    }
+  });
   const selector = { aixcut_open: "target", aixcut_read: "view", aixcut_review: "view" };
 
   test(`${host}: every referenced MCP tool exists in the live catalog`, () => {

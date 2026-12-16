@@ -190,15 +190,15 @@
     },
     {
       "path": "skills/aixcut-basics/SKILL.md",
-      "sha256": "60487255a0cf13ecac752ed2e5fbb189cf7a54fd59134d023ac357295dc1e9c2"
+      "sha256": "9b79b4a50c199c327ce7ad3973e72ad38386e8a85ce3c349c0d4c04e94182a2f"
     },
     {
       "path": "skills/aixcut-captions/references/actions.md",
-      "sha256": "7ddfbbcb3fea08bbddc162a4e3009e23d6e1c1ad5b213c15c982fc5819c56643"
+      "sha256": "53d2f22f31d52deee15fc162a3ba547a35e3b285370892aa51bb63133594528c"
     },
     {
       "path": "skills/aixcut-captions/SKILL.md",
-      "sha256": "960051d6c490311400dba8e1ef2ba14890b6a3743a4c86bbed95226d03f5a40e"
+      "sha256": "4a27ddf76cd4a1c4287dc83bd51455a072e4b3ce4a8e22b16dd0c5174d4dd673"
     },
     {
       "path": "skills/aixcut-creator/SKILL.md",
@@ -218,7 +218,7 @@
     },
     {
       "path": "skills/aixcut-generation/references/providers.md",
-      "sha256": "c1d43865457c502160de0fef41b2a1efa4b5d8d32f049b937077cea5bbab2f7a"
+      "sha256": "15e8afb160b2cf0ac3196656635552eeb4335d7b70519803f94bdb42f179aa23"
     },
     {
       "path": "skills/aixcut-generation/SKILL.md",
@@ -226,7 +226,7 @@
     },
     {
       "path": "skills/aixcut-known-errors/SKILL.md",
-      "sha256": "4b02c7a55a5ee6d15172819cf059b60521c0ecee1ce33d6da8074241f4326dc6"
+      "sha256": "fd50a418c99d212ba27a2024c08266afcf623307894a12bb79dee10ffdfd71c1"
     },
     {
       "path": "skills/aixcut-login/agents/openai.yaml",
@@ -250,11 +250,11 @@
     },
     {
       "path": "skills/aixcut-talking-head/SKILL.md",
-      "sha256": "56d7a354d3a3b37cd9595a6697e5cde1eceaa4ff48c6f7351db746d3cd477144"
+      "sha256": "6f9afa368768a968632663f80f4e4e506ecb4af952c5b4dffcadd2475a573be3"
     },
     {
       "path": "skills/aixcut-timeline-editing/references/actions.md",
-      "sha256": "09a9a58dffaebf66c8f387c4ebc54697d04a925ad6f276d33380d0850c902642"
+      "sha256": "c35da154b8a4795bfc0b9c304aaa0560760c22a245696939940d7c43346d7a58"
     },
     {
       "path": "skills/aixcut-timeline-editing/references/frontend-actions.md",
@@ -262,7 +262,7 @@
     },
     {
       "path": "skills/aixcut-timeline-editing/SKILL.md",
-      "sha256": "ad4b4b638f8d7bcead7e8695d9da8bd9aeb7a17ae3e3d8ba192457be275abba1"
+      "sha256": "36726750fcf6f66b06a2c59c3006092eb1d79dae87987f7e1cbfd54474a441f6"
     },
     {
       "path": "skills/aixcut-verification/references/actions.md",
@@ -290,7 +290,7 @@
     },
     {
       "path": "skills/aixcut-voice/references/actions.md",
-      "sha256": "b1f76e4c7e76d890353fb8087d7024ae2ad9658a3e4436a73701aaf1715de604"
+      "sha256": "45079287ffc04449ad79789978dac62dc81c17589c5175524c31bc289b4cbf10"
     },
     {
       "path": "skills/aixcut-voice/references/video-sync.md",

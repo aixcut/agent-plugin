@@ -18,7 +18,7 @@ try {
   await cp(source, root, { recursive: true });
   const plugin = await read(".codex-plugin/plugin.json");
   plugin.name = "aixcut-local";
-  plugin.version = "1.0.8";
+  plugin.version = "1.0.12";
   plugin.description = "通过本机 MCP 服务检索素材、精剪口播、制作字幕并检查成片。需要连接 Aixcut 项目。";
   Object.assign(plugin.interface, {
     displayName: "Aixcut 剪辑助手（本地测试版）",
