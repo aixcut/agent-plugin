@@ -116,15 +116,8 @@ export const clearBridgeState = (stateFile) => {
   }
 };
 
-/**
- * 桥的服务进程必须拿干净的环境起。
- *
- * 宿主会给子进程注入 NODE_OPTIONS（沙箱文件代理之类的 --require）。桥继承它以后，
- * 读用户文件走的就是宿主代理；会话一结束代理失效，第一次取文件就报
- * connect failed: Connection refused。清掉它，桥只用自己的 node 读盘。
- */
-export const bridgeChildEnv = (env = process.env) =>
-  Object.fromEntries(Object.entries(env).filter(([key]) => key !== 'NODE_OPTIONS'));
+// 保留宿主注入的文件访问策略，子进程沿用同一运行环境。
+export const bridgeChildEnv = (env = process.env) => ({ ...env });
 
 /**
  * 已在跑的桥能不能直接服务这次的文件。
