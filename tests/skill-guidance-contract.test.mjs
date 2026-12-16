@@ -22,6 +22,8 @@ for (const host of hosts) {
     assert.match(guide, /page_status.*omit .*timeline_id/);
     assert.match(guide, /UUID v4.*schedule_run_now/);
     assert.match(guide, /mutation_receipt.*original key/);
+    const timeline = readFileSync(join(skillsRoot, "aixcut-timeline-editing/SKILL.md"), "utf8");
+    assert.match(timeline, /NLE_IDEMPOTENCY_CONFLICT.*mutation_receipt.*never switch keys/i);
   });
   const catalog = readJson(join(hostRoot, "contracts/mcp-tool-catalog.json"));
   const tools = new Map(catalog.tools.map((tool) => [tool.name, new Set(tool.actions)]));

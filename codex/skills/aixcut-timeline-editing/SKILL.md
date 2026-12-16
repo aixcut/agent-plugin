@@ -97,7 +97,7 @@ Treat every requested visual annotation as a typed timeline element before writi
 - `created` contains typed entries `{ id, ref, type }`. A caption or text write can create both clip rows and component rows, so count the `clip:` entries when reporting actual clips.
 - `duplicate: true` means the UUID replayed an earlier successful write and did not add another change.
 - For `status_unknown`, preserve every original parameter and reuse the same UUID.
-- Never reuse a UUID for different parameters or intent. A same-key retry against the same project, timeline and action is treated as a replay (`duplicate: true`) even when the re-planned payload drifted; `NLE_IDEMPOTENCY_CONFLICT` means the key was reused for a different target, so check the timeline before redoing with a fresh UUID.
+- Never reuse a UUID for different parameters or intent. On `NLE_IDEMPOTENCY_CONFLICT`, check the original `mutation_receipt` and read back the target. Never switch keys or retry automatically. Only an exact mutation hash match confirms a duplicate.
 
 ## Canvas, audio, and tracks
 
