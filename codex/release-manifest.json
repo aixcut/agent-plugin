@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plugin": {
     "name": "aixcut",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "host": "codex"
   },
   "server_contract": {
@@ -18,7 +18,7 @@
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
-      "sha256": "b9f0fa74c6426934e7b395cffbd57571c69e629f885a4cee1fac7e577111ee55"
+      "sha256": "03bec01c562fa2a5aae9014a81358e9f96bd0c5403498448e2397db35db11d5c"
     },
     {
       "path": ".mcp.json",
@@ -30,7 +30,7 @@
     },
     {
       "path": "contracts/compatibility.json",
-      "sha256": "fc6672680e909fb7573181a994991e3fe6223b714a596cddd96c31e43f3cfc40"
+      "sha256": "b706ae14ef487612c7e38f6173ca2ddc42daaef4610e58729920975a68477da6"
     },
     {
       "path": "contracts/core/action-contract.json",
