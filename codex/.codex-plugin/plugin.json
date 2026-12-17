@@ -34,7 +34,7 @@
     ],
     "websiteURL": "https://aixcut.cn",
     "supportURL": "https://github.com/aixcut/agent-plugin/issues",
-    "brandColor": "#0B5CFF",
+    "brandColor": "#28FFA9",
     "composerIcon": "./assets/logo.svg",
     "logo": "./assets/logo.svg",
     "defaultPrompt": [

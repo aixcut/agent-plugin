@@ -18,7 +18,7 @@
   "files": [
     {
       "path": ".codex-plugin/plugin.json",
-      "sha256": "03bec01c562fa2a5aae9014a81358e9f96bd0c5403498448e2397db35db11d5c"
+      "sha256": "4de7e675551b98ee250dc9c8ed4d552e55f764d1aa34d449053a7764c8513afa"
     },
     {
       "path": ".mcp.json",
@@ -26,7 +26,7 @@
     },
     {
       "path": "assets/logo.svg",
-      "sha256": "be795a6311a41b9fd35deda78cfd4ab50c70939e1564e1f4449ef0e9afcdb47b"
+      "sha256": "0367f087e8e5a5e49b7206108a9b18d93e031f06832ece8a916af0041b295014"
     },
     {
       "path": "contracts/compatibility.json",
