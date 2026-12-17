@@ -76,7 +76,7 @@
         "commerce_description": "The Aixcut plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Initial Aixcut plugin release with project access, timeline editing, captions, media generation, verification, and export workflows."
+        "release_notes": "Aixcut 1.1.0 adds AI avatars, background removal, and tools to find scene changes, beats, and pauses in your footage. You can also save editing preferences and schedule recurring tasks. Project switching in the in-app browser is more reliable, and clearer error messages help you resume interrupted edits."
       },
       "interface": {
         "displayName": "Aixcut – AI Video Editor",
@@ -96,9 +96,9 @@
         "composerIcon": "./assets/logo.svg",
         "logo": "./assets/logo.svg",
         "defaultPrompt": [
-          "Open my Aixcut projects.",
-          "Read my current Aixcut timeline before editing.",
-          "Create a short video from a script and my available media."
+          "Show me my Aixcut projects so I can pick one to edit.",
+          "Turn my footage into a 30-second highlight reel with captions.",
+          "Help me choose an AI avatar and voice for my script."
         ]
       }
     }
