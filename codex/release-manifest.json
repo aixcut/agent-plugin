@@ -190,7 +190,7 @@
     },
     {
       "path": "skills/aixcut-basics/SKILL.md",
-      "sha256": "9b79b4a50c199c327ce7ad3973e72ad38386e8a85ce3c349c0d4c04e94182a2f"
+      "sha256": "a7d89fcef2e82d6817358d66cf2a94fc938adcf54dc1893567429c4b1c421e13"
     },
     {
       "path": "skills/aixcut-captions/references/actions.md",
@@ -270,7 +270,7 @@
     },
     {
       "path": "skills/aixcut-verification/SKILL.md",
-      "sha256": "267f80517ddff151ceb4b54a8ed2d88615d9977c9e68f9fa0735c23485ce39e6"
+      "sha256": "3ff6ae3ccb726beceb7a324c4f1804d413ab47022f90a0f031a8b7ea941ce465"
     },
     {
       "path": "skills/aixcut-video-assembly/references/pipeline.md",
