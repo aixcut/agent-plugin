@@ -170,7 +170,7 @@
     },
     {
       "path": "skills/aixcut-basics/references/intent-routing.md",
-      "sha256": "9a8d1716027af93dea02ca64cc8ac39b0c4dca911ad8ac068e68dc04398df1ec"
+      "sha256": "91ef644b32c75ca302ef2c6a8b42fa9dc3c3cfd42143c2b78ee44b943a6b9601"
     },
     {
       "path": "skills/aixcut-basics/references/language.md",
@@ -190,7 +190,7 @@
     },
     {
       "path": "skills/aixcut-basics/SKILL.md",
-      "sha256": "72ee81c229f8a439243ee9ae7cfe92d0c802047b50c3780a04ec84295d24dd80"
+      "sha256": "e37867ada25e53e0600447ba3f0ca357dba915613c17f6cc16d331f1627af745"
     },
     {
       "path": "skills/aixcut-captions/references/actions.md",
@@ -246,7 +246,7 @@
     },
     {
       "path": "skills/aixcut-projects/SKILL.md",
-      "sha256": "58f2be076e9656b43fa84c12c9ff110ed2a8c5ac94c935dab0725988d3e21509"
+      "sha256": "c5d46ecd40b09634bb2a639b68a17e7cdc8ba363cebe20451fa9588680f34371"
     },
     {
       "path": "skills/aixcut-talking-head/SKILL.md",

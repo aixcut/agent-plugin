@@ -79,7 +79,7 @@
         "release_notes": "Initial Aixcut plugin release with project access, timeline editing, captions, media generation, verification, and export workflows."
       },
       "interface": {
-        "displayName": "Aixcut",
+        "displayName": "Aixcut – AI Video Editor",
         "shortDescription": "AI video editing, made faster",
         "longDescription": "Create videos faster with Aixcut, your all-in-one AI video editing expert for talking-head fine cuts, livestream clips, e-commerce feed ads, TV commercials, and batch content production. Aixcut Studio supports exporting project files to major post-production software.",
         "developerName": "CSEQ Labs",

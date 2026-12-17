@@ -114,8 +114,8 @@ rewrite("skills/aixcut-projects/SKILL.md", (s) =>
   s
     .replace(/Never use `codex exec`, a subagent, another MCP client, or a plain Project URL as a substitute/g, "Never use a subagent, another MCP client, or a plain Project URL as a substitute")
     .replace(
-      /After a successful call, immediately open the complete `result\.browser_handoff\.url` with Codex Desktop's official browser-opening capability\. This Skill supplies the Codex opening arguments locally:\s*```javascript[\s\S]*?```/g,
-      "After a successful call, present or open the complete `result.browser_handoff.url` using the host's browser-opening capability so the user enters the bound Aixcut Studio project page directly.",
+      /Only for requested navigation with a fresh handoff, open the complete `result\.browser_handoff\.url` with Codex Desktop's official browser-opening capability\. This Skill supplies the Codex opening arguments locally:\s*```javascript[\s\S]*?```/g,
+      "Only for requested navigation with a fresh handoff, privately open the complete `result.browser_handoff.url` using the host's built-in browser so the user enters the bound Aixcut Studio project page directly.",
     )
     .replace(/the Codex Host completes OAuth/g, "the host completes OAuth"),
 );
