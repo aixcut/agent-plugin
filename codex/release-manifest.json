@@ -210,11 +210,11 @@
     },
     {
       "path": "skills/aixcut-export/references/actions.md",
-      "sha256": "00d1c724ffdf29514fde17b956aa29a8cf85ffb784630268f1d2bb77d56fb97d"
+      "sha256": "8c25b24743d938ddae9eb89e6f202575e741dcf84ba03666f475783699c012a0"
     },
     {
       "path": "skills/aixcut-export/SKILL.md",
-      "sha256": "e33dd481f06ee3bc1431f9398ab388c6c7becc263e6e9f6fbdfa12f1addce5fe"
+      "sha256": "9fbf21e665df2e1984ec9ae515c7a78f404cdede72c296b22abbfcca1750b18a"
     },
     {
       "path": "skills/aixcut-generation/references/providers.md",
