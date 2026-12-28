@@ -66,7 +66,7 @@
     "mainSkill": "aixcut-export",
     "requiredSkills": ["aixcut-basics", "aixcut-export", "aixcut-verification"],
     "forbiddenTools": [],
-    "requiredTools": ["aixcut_read", "aixcut_review", "aixcut_export"],
+    "requiredTools": ["aixcut_read", "aixcut_review", "aixcut_frontend"],
     "sequence": ["read", "review", "export_submit", "export_get"]
   },
   {
