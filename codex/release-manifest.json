@@ -214,7 +214,7 @@
     },
     {
       "path": "skills/aixcut-export/SKILL.md",
-      "sha256": "9fbf21e665df2e1984ec9ae515c7a78f404cdede72c296b22abbfcca1750b18a"
+      "sha256": "42ae29ec24a5cd3e37a76f5d6171f175b7f80bd4c2727e971d3c664ad1fe239d"
     },
     {
       "path": "skills/aixcut-generation/references/providers.md",
@@ -262,7 +262,7 @@
     },
     {
       "path": "skills/aixcut-timeline-editing/SKILL.md",
-      "sha256": "36726750fcf6f66b06a2c59c3006092eb1d79dae87987f7e1cbfd54474a441f6"
+      "sha256": "be7381929494e447aa58fd4053832f625b20bc6dcbbb0aa896ab896577040db3"
     },
     {
       "path": "skills/aixcut-verification/references/actions.md",
