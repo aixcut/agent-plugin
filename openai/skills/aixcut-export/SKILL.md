@@ -15,6 +15,8 @@ Finishing an edit is not export authorization. After final review, stop and tell
 
 ## Tool selection
 
+Use the browser for original file checks. Keep `aixcut_export` disabled.
+
 | Intent | Tool |
 | --- | --- |
 | Open the local browser export dialog | `aixcut_frontend(action="export_timeline")` |

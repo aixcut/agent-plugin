@@ -136,7 +136,7 @@ Call:
 {"action":"prompt_add_material"}
 ```
 
-A completed response means the upload area is open. Tell the user to select or drag files. After the user confirms upload, read `aixcut_read(view="sources")` and match by `file_name`; do not call `prompt_add_material` again.
+A completed response means the upload area is open. Tell the user to select or drag files. After the user confirms upload, read `aixcut_read(view="sources")` and confirm the Media ID and version; do not call `prompt_add_material` again.
 
 ### Import an explicit local path
 
@@ -158,13 +158,14 @@ Try to start the headed browser and bridge yourself. Only after that startup or 
 The response includes `import_ids`. Poll only those IDs with `import_status`. Follow `next_action.after_seconds`; do not re-import while an item is running. An item is settled only when its status is `ready`, `failed`, or `cancelled`, and its `private_copy` is no longer `copying`.
 
 - On `ready`, use the returned `media_id` directly; do not search `sources` just to rediscover which source was imported.
-- On `unknown`, the page no longer tracks the import (for example, after a refresh). Reread `sources` and match by `file_name`.
+- On `unknown`, use the Project sources to locate candidates. Verify the Media ID, file revision and original on the editing page with `media.local_status`. A matching filename alone cannot identify the bytes.
 - Retry `failed` or `cancelled` only when `retryable` is `true`; otherwise report its `error_code` and `error_message`.
-- `private_copy=ok` means the complete local copy is saved. `fallback` means the media remains usable, but refresh or page export may fail to access the original; report `private_copy_reason`. Removing a clip from the timeline does not remove this copy. It is released when the source is deleted from the library or the Project is deleted.
+- `private_copy=ok` confirms that the original was saved and read back in this browser profile. On `fallback` report `private_copy_reason` and stop before inserting that item. Offer to link the original or download an available cloud copy. Respect a stopped download.
+- Before inserting a source, check `can_edit` for that project and revision. If file preparation is pending, wait for the returned operation or the user to finish preparing it. Retry only after reading the current timeline and confirming that the change is still needed.
 
 ASR is independent of the file import status. Use `import_status` only until each import is settled; it is not the source of transcription status. When the user's task depends on speech or transcript text, call `aixcut_read(view="sources")`, match the source by the returned `media_id`, and check its `transcript_status` and `transcription_tasks`. Active transcription states are `pending`, `queued`, `running`, `processing`, `submitted`, or `retrying`; wait briefly and reread `sources`; do not keep polling the settled import or re-import. If needed to confirm whether transcription should exist, call `aixcut_read(view="source", source=media_id)` and check `has_audio`. Do not wait for ASR when there is no audio or the task only needs visual evidence. Read `source_lines` only after the matching source has `transcript_status=available`; report empty, outdated, or failed transcription instead of fabricating text or re-importing.
 
-For `prompt_add_material`, there is no `import_id`. After the user says the upload is complete, reread `sources` and match by filename. If it has not appeared, wait about 15 seconds and reread; never reopen the prompt to confirm the same upload.
+For `prompt_add_material`, there is no `import_id`. After the user says the upload is complete, reread `sources` and verify the Media ID and version. If it has not appeared, wait about 15 seconds and reread; never reopen the prompt to confirm the same upload.
 
 ### Upload through a temporary link
 
